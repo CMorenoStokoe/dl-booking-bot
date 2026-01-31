@@ -1,0 +1,7 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "Push-Location": true,
+        "git rev-parse": true,
+        "Pop-Location": true
+    }
+}
