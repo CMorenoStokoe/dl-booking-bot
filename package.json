@@ -1,0 +1,13 @@
+{
+	"name": "dl-booking-bot",
+	"version": "1.0.0",
+	"description": "This is a bot intended to book tennis court appointments programmatically through the David Lloyd app",
+	"license": "ISC",
+	"author": "",
+	"type": "commonjs",
+	"main": "index.js",
+	"repository": "https://github.com/CMorenoStokoe/dl-booking-bot",
+	"scripts": {
+		"start": "cd app && docker compose up"
+	}
+}

@@ -1,0 +1,20 @@
+services:
+  # Get containerised Android emulator (2.9gb)
+  android-emulator:
+    image: budtmo/docker-android:emulator_11.0
+    container_name: android-container
+    ports:
+      - "6080:6080"
+      - "5554:5554"
+      - "5555:5555"
+    environment:
+      EMULATOR_DEVICE: "Samsung Galaxy S10"
+      WEB_VNC: "true"
+    volumes:
+      - android-data:/home/androidusr
+
+# Create storage volume so we don't lose emulator data on container restart
+# Note: This also speeds up container start time due to not having to re-create the emulator    
+volumes:
+  android-data:
+    driver: local
